@@ -1,12 +1,9 @@
 # Digital behaviour and depression: mobile and desktop
 
-Longitudinal study of six waves. Each wave pairs a PHQ-9 survey
-with two weeks of passively logged mobile and desktop web use. We test
-whether digital behaviour features differ between participants with high and
-minimal depressive symptoms (with Bayes factors for absent differences),
-and whether they are associated with depression severity (PHQ-9 total
-score) in linear mixed models at the population level. Item-level logistic mixed models show which PHQ-9 symptoms each behaviour
-is associated with.
+Longitudinal study of six waves. Each wave pairs a PHQ-9 survey with two weeks of digital trace data. 
+We test whether digital behavior features differ between participants with high and minimal depressive symptoms,
+and whether they are associated with depression severity (PHQ-9 total score) in linear mixed models at the population level. 
+Item-level logistic mixed models show which PHQ-9 symptoms each behavior is associated with.
 
 ## Repository structure
 
@@ -38,8 +35,6 @@ code/
     _plot_style.py         sizes, fonts, colours, display labels
     fig_group_comparison_forest.py  group comparison forest plot
 data/                      input data from Zenodo 
-outputs/                   everything generated
-  features/  analysis/  sensitivity/  figures/
 ```
 
 ## Data
