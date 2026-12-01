@@ -1,0 +1,14 @@
+data/
+outputs*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory
+.RData
+.Rapp.history
+outputs_d/
+pid_key.csv
+run_on_triton.sh
+compare_runs.py
+run_*.log
